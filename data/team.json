@@ -27,31 +27,31 @@
       "members": [
         {
           "name": "Enrico Quaglia",
-          "affiliation": "University of Genoa, Italy",
+          "affiliation": "",
           "role": "Researcher",
           "photo": "assets/team/quaglia.jpg"
         },
         {
           "name": "Lise Delfosse",
-          "affiliation": "Université libre de Bruxelles (ULB), Belgium",
-          "role": "Research Assistant",
+          "affiliation": "",
+          "role": "",
           "photo": "assets/team/delfosse.jpg"
         },
         {
           "name": "Adrian Sabau",
-          "affiliation": "Université libre de Bruxelles (ULB), Belgium",
-          "role": "Research Assistant",
+          "affiliation": "",
+          "role": "",
           "photo": "assets/team/sabau.jpg"
         },
         {
           "name": "Aurore Neuray",
-          "affiliation": "Université libre de Bruxelles (ULB), Belgium",
-          "role": "Research Assistant",
+          "affiliation": "",
+          "role": "",
           "photo": "assets/team/neuray.jpg"
         },
         {
           "name": "Dario Pio Muccilli",
-          "affiliation": "Scuola Superiore Sant’Anna, Pisa, Italy",
+          "affiliation": "",
           "role": "Researcher",
           "photo": "assets/team/muccilli.jpg"
         }

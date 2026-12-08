@@ -185,7 +185,7 @@ const CMS = {
                 <div class="team-card-body">
                     <h4 data-edit="${base}.${i}.name">${m.name}</h4>
                     ${m.role ? `<div class="team-card-role" data-edit="${base}.${i}.role">${m.role}</div>` : ''}
-                    <div class="team-card-affiliation" data-edit="${base}.${i}.affiliation">${m.affiliation}</div>
+                    ${m.affiliation ? `<div class="team-card-affiliation" data-edit="${base}.${i}.affiliation">${m.affiliation}</div>` : ''}
                 </div>
             </div>`;
     },
