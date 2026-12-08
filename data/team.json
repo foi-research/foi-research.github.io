@@ -28,7 +28,7 @@
         {
           "name": "Enrico Quaglia",
           "affiliation": "University of Genoa, Italy",
-          "role": "Research Assistant",
+          "role": "Researcher",
           "photo": "assets/team/quaglia.jpg"
         },
         {
@@ -48,6 +48,12 @@
           "affiliation": "Université libre de Bruxelles (ULB), Belgium",
           "role": "Research Assistant",
           "photo": "assets/team/neuray.jpg"
+        },
+        {
+          "name": "Dario Pio Muccilli",
+          "affiliation": "Scuola Superiore Sant’Anna, Pisa, Italy",
+          "role": "Research Consultant",
+          "photo": "assets/team/muccilli.jpg"
         }
       ]
     },

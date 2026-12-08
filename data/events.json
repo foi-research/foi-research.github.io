@@ -5,6 +5,65 @@
       "year": "2026",
       "events": [
         {
+          "name": "CEPAP Research Seminar Series",
+          "location": "Brussels, Belgium",
+          "date": "4 December 2026",
+          "items": [
+            {
+              "type": "Research Seminar",
+              "title": "When Requester Identity Does Not Matter for Access to Government Information: Evidence from a Preregistered Freedom of Information Field Experiment in Romania",
+              "lines": [
+                "Speakers: Lorenzo Cicatiello & Giuseppe Lucio Gaeta (University of Naples L’Orientale, Italy)",
+                "Hosted by the Centre d’Étude des Politiques et de l’Administration Publique (CEPAP) at Université libre de Bruxelles, the seminar presented findings from the TRANSACT field experiment in Romania. The discussion focused on the relationship between requester identity and administrative responsiveness, contributing to the project's comparative research on Freedom of Information implementation and bureaucratic behaviour."
+              ]
+            }
+          ],
+          "images": [
+            {
+              "image": "assets/events/cepap-seminar-1.jpg",
+              "caption": "CEPAP Research Seminar, Université libre de Bruxelles"
+            },
+            {
+              "image": "assets/events/cepap-seminar-2.jpg",
+              "caption": "CEPAP Research Seminar participants, ULB Solbosch Campus"
+            }
+          ],
+          "files": [
+            {
+              "label": "CEPAP Research Seminar Series programme (PDF)",
+              "url": "assets/events/cepap-research-seminar-series.pdf"
+            }
+          ]
+        },
+        {
+          "name": "Korean Association for Local Government Studies (KALGS) Annual Conference 2026",
+          "location": "Gyeongju, South Korea / Online",
+          "date": "26 November 2026",
+          "items": [
+            {
+              "type": "Organized Panel",
+              "title": "Local Government and Digitalisation: Innovation, Transparency and Citizen Engagement",
+              "lines": [
+                "Jointly organized by CEPAP and the Korean Association for Local Government Studies (KALGS), this international research panel showcased ongoing research on the digital transformation of local government, addressing public sector innovation, administrative transparency, and citizen engagement.",
+                "The panel featured two contributions from the TRANSACT research programme, presenting findings from observational research using digital FOI platform data and an implementation audit conducted in Armenia.",
+                "Panel programme:",
+                "Giovanni Esposito (Université libre de Bruxelles) – Introduction to CEPAP and its research activities.",
+                "Emanuele Gabriel Margherita (Link Campus University) – The Sociotechnical Design of Smart City Projects: A Configurational Approach for Service Innovation.",
+                "Vincent Mabillard (Université libre de Bruxelles) – Social-media Engagement in Municipalities: A Citizen Perspective.",
+                "Enrico Quaglia (University of Genoa / Université libre de Bruxelles) – Is Everyone Equal Before the Law? Assessing Gendered Information Needs and Administrative Responsiveness through Digital FOI Platforms.",
+                "Anzhela Amirjanyan (Université libre de Bruxelles) – Digital Access, Administrative Response: An Implementation Audit of Municipal Responsiveness to Freedom of Information Requests in Armenia.",
+                "The event contributed to strengthening scientific collaboration between CEPAP and the South Korean public administration research community."
+              ]
+            }
+          ],
+          "images": [
+            {
+              "image": "assets/events/kalgs-panel-poster.jpg",
+              "caption": "KALGS Annual Conference 2026 — CEPAP organized panel"
+            }
+          ]
+        },
+        {
           "name": "Italian Political Science Association (SISP)",
           "location": "Trento, Italy",
           "date": "3–5 September 2026",
@@ -57,7 +116,7 @@
               "title": "How Public Institutions Create Value for Society in Complex Governance Systems: Bridging Politics and Public Administration",
               "lines": [
                 "Giovanni Esposito was invited as one of five international emerging scholars to present his research agenda on public administration, transparency, and comparative governance. The roundtable brought together researchers from Europe, North America, and Asia to discuss new directions for international collaborative research in public administration.",
-                "The presentation showcased the broader research programme underpinning TRANSACT, highlighting its practice-based approach to Freedom of Information implementation and its combination of randomized field experiments and computational social science. The event also provided the opportunity to strengthen collaborations with South Korean scholars and to advance preparations for the South Korean field experiment, developed in partnership with Inha University as part of the TRANSACT comparative research programme.",
+                "The presentation showcased the broader research programme underpinning TRANSACT, highlighting its practice-based approach to Freedom of Information implementation and its combination of implementation audits, observational studies, and randomized field experiments. The event also provided an opportunity to establish and strengthen collaborations with South Korean scholars, laying the foundations for the South Korean field experiment developed as part of the TRANSACT comparative research programme.",
                 "Participants: Ana-Maria Dimand (Florida State University), Andrew Sullivan (University of Central Florida), Ning Liu (City University of Hong Kong), Wenchi Wei (Tsinghua University), and Giovanni Esposito (Université libre de Bruxelles).",
                 "Organizers: Donwe Choi (Hanyang University) and Jinsol Park (Inha University)."
               ]
