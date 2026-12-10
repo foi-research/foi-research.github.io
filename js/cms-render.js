@@ -474,7 +474,57 @@ const CMS = {
             }
         });
         el.innerHTML = html;
+        this.clampEventText(el);
         this.done();
+    },
+
+    // House rule (10/12/2026): every event card shows at most 3 lines of description;
+    // longer text fades out and opens with «Read more», so all cards keep the same rhythm.
+    clampEventText(root) {
+        const MAX_LINES = 3;
+        const apply = () => {
+            if (document.body.classList.contains('foi-editing')) return;
+            root.querySelectorAll('.contrib-lines').forEach((box) => {
+                if (box.classList.contains('is-open')) return;
+                box.classList.remove('is-clamped');
+                box.style.maxHeight = '';
+                const first = box.querySelector('.contrib-line');
+                if (!first) return;
+                const lh = parseFloat(getComputedStyle(first).lineHeight) || 24;
+                const limit = Math.round(lh * MAX_LINES);
+                let btn = box.nextElementSibling;
+                if (!btn || !btn.classList.contains('contrib-more')) btn = null;
+                if (box.scrollHeight <= limit + 2) { if (btn) btn.remove(); return; }
+                box.classList.add('is-clamped');
+                box.style.maxHeight = limit + 'px';
+                box.dataset.limit = limit;
+                if (!btn) {
+                    btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.className = 'contrib-more';
+                    btn.textContent = 'Read more';
+                    btn.setAttribute('aria-expanded', 'false');
+                    btn.addEventListener('click', () => {
+                        const open = !box.classList.contains('is-open');
+                        box.classList.toggle('is-open', open);
+                        box.classList.toggle('is-clamped', !open);
+                        box.style.maxHeight = (open ? box.scrollHeight : box.dataset.limit) + 'px';
+                        btn.textContent = open ? 'Show less' : 'Read more';
+                        btn.setAttribute('aria-expanded', String(open));
+                    });
+                    box.after(btn);
+                }
+            });
+        };
+        apply();
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(apply);
+        let t; window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(apply, 150); });
+        new MutationObserver(() => {
+            if (document.body.classList.contains('foi-editing')) {
+                root.querySelectorAll('.contrib-lines').forEach((b) => { b.classList.remove('is-clamped', 'is-open'); b.style.maxHeight = ''; });
+                root.querySelectorAll('.contrib-more').forEach((b) => b.remove());
+            } else apply();
+        }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
     },
 
     // =========================================

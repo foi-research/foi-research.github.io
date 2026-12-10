@@ -1474,6 +1474,17 @@ h1, h2, h3, h4 {
 }
 .contrib-title { font-weight: 600; color: var(--gray-800); line-height: 1.5; margin-bottom: 0.4rem; }
 .contrib-line { font-size: 0.92rem; color: var(--gray-600); line-height: 1.65; }
+.contrib-lines { position: relative; overflow: hidden; transition: max-height .35s ease; }
+.contrib-lines.is-clamped::after {
+    content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1.6em;
+    background: linear-gradient(to bottom, rgba(255,255,255,0), #fff); pointer-events: none;
+}
+.contrib-more {
+    margin-top: 0.35rem; padding: 0; border: 0; background: none; cursor: pointer;
+    font: inherit; font-size: 0.88rem; font-weight: 600; color: var(--blue-accent);
+}
+.contrib-more:hover { color: var(--blue-deep); }
+.contrib-more:focus-visible { outline: 2px solid var(--blue-accent); outline-offset: 2px; border-radius: 4px; }
 
 /* ============================================
    PARTNERS cards

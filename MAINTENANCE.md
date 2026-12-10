@@ -178,3 +178,12 @@ Changes appear live within 1–2 minutes.
 - **Animations**: Elements with class `reveal` fade in on scroll. Add `reveal-delay-1` through `reveal-delay-4` for staggered animation.
 - **Responsive**: The site is fully responsive. Test on mobile after changes.
 - **Navbar**: Active page is marked with `class="active"` on the nav link. Update this when copying page templates.
+
+---
+
+## Events: same size for every card (10/12/2026)
+
+Every contribution on the Events page shows at most **3 lines** of description. Longer text fades out and gets a
+**Read more** link that opens the full text (and **Show less** to close it). Cards with short text are unchanged.
+Code: `clampEventText()` in `js/cms-render.js` (change `MAX_LINES` there) and `.contrib-lines` / `.contrib-more` in
+`css/style.css`. In the editor (edit mode) the full text is always shown, so it can be edited.
